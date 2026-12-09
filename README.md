@@ -4,7 +4,7 @@ Repositório com exercícios e projetos da residência em análise de dados.
 
 ## Tecnologias
 - Python
-- (adicione outras conforme avançar: pandas, NumPy, Matplotlib, etc.)
+- Pandas, NumPy, Matplotlib, etc.)
 
 ## Estrutura
 - `data/`: conjuntos de dados usados nos exercícios
