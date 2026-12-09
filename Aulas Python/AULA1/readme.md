@@ -48,5 +48,3 @@ Material da disciplina **Fundamentos de Dados e Lógica de Programação** (Prof
 6. Converter segundos para o formato hora:minuto:segundos (`exercicio_06.py`)
 7. Sistema de folha de pagamento com INSS e vale transporte (`exercicio_07.py`)
 
-## Anotações
-- ...
