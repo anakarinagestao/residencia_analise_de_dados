@@ -1,4 +1,4 @@
-# Residência de Software — Aula 2  
+# Residência de Dados — Aula 2  
 ## Estruturas Condicionais em Python
 
 Resumo do conteúdo estudado na Aula 2 sobre decisões em programas Python.
